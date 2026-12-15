@@ -1,9 +1,13 @@
 // Kamil Guluzada 251ADB067
 // Resources used:
 //  1. A Tour of Go: https://go.dev/tour/
+//     Used for: slices, functions, loops and goroutines.
 //  2. Go Documentation: https://go.dev/doc/
+//     Used for: sync.WaitGroup, strconv.Atoi, strings.TrimSpace
+//     and fmt.Errorf.
 //  3. Donovan, A. A. and Kernighan, B. W. (2015).
 //     The Go Programming Language. Addison-Wesley Professional.
+//     Used for: understanding Go programming concepts.
 package main
 
 import (
